@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="MCP-notebookLM" width="100%" />
+</p>
+
 # 📓 NotebookLM MCP Server (Python & FastMCP)
 
 <p align="center">
